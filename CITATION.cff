@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/p-matchings-irredundant-complexity-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25311569"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25311569"
+    description: "Zenodo archived release"
 date-released: "2026-12-17"
