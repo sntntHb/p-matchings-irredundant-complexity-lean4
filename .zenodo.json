@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21120 (Part 2): Complexity of Vertex-Irredundant and Edge-Irredundant Matchings",
+  "description": "Complete Lean 4 formalization resolving Open Question OP-5 (computational complexity) for the two remaining Section-4 $P$-matching classes from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1805.03334",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
