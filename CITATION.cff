@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21120 (Part 2): Complexity of Vertex-Irredundant and Edge-Irredundant Matchings"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/p-matchings-irredundant-complexity-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
