@@ -1,5 +1,7 @@
 # FORM-21120 (Part 2): Complexity of Vertex-Irredundant and Edge-Irredundant Matchings
 
+[![Verify Lean 4](https://github.com/sntntHb/p-matchings-irredundant-complexity-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/p-matchings-irredundant-complexity-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311569.svg)](https://doi.org/10.5281/zenodo.25311569)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
 [![Unsolved Science PR](https://img.shields.io/badge/unsolved--science-PR%20%234972-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4972)
